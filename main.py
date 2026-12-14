@@ -25,7 +25,7 @@ class ExcuseParts:
 
 PARTS = ExcuseParts(
     apology="Sorry I'm late",
-    culprits="my keys, wallet, and one shoe had unionized this morning",
+    culprits="my keys, wallet, and one shoe had unionized",
     demand="and demanded to be found separately, with breaks",
 )
 
